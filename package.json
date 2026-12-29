@@ -94,6 +94,8 @@
       "icon": "src/assets/LX.ico"
     },
     "nsis": {
+      "installerSidebar": "build/installerSidebar.bmp",
+      "uninstallerSidebar": "build/installerSidebar.bmp",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
